@@ -117,7 +117,6 @@ function stack(t) {
 }
 for (const [name, t] of Object.entries(themes)) {
   fs.writeFileSync(path.join(out, `stack-${name}.svg`), stack(t));
-  fs.writeFileSync(path.join(out, `activity-${name}.svg`), activity(t));
   fs.writeFileSync(path.join(out, `languages-${name}.svg`), languages(t));
 }
 console.log(cal.totalContributions, 'contributions,', active, 'active days;', langs.map(l => `${l.name} ${l.pct.toFixed(1)}%`).join(', '));

@@ -83,13 +83,7 @@ Longer write-ups of my design work are at **[ayomideolukoga.com](https://ayomide
 
 ## On GitHub
 
-Most of my repositories are private while the products are in development, so the graph below includes that work.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img src="assets/activity-dark.svg" width="100%" alt="Contribution graph: 197 contributions on 39 active days in the last year, including private repositories">
-</picture>
+Most of my repositories are private while the products are in development.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
