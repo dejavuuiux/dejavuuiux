@@ -1,0 +1,10 @@
+{
+  viewer {
+    contributionsCollection {
+      contributionCalendar { totalContributions weeks { contributionDays { date contributionCount } } }
+    }
+    repositories(first: 50, ownerAffiliations: OWNER, isFork: false) {
+      nodes { name languages(first: 10, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name } } } }
+    }
+  }
+}

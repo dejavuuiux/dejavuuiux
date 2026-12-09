@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="dejavu, designer who codes">
+  <rect width="1200" height="380" rx="14" fill="#0c0c0c"/>
+  <rect x="0.5" y="0.5" width="1199" height="379" rx="14" fill="none" stroke="#2a2a29"/>
+  <g font-family="Inter, 'Helvetica Neue', Helvetica, 'Segoe UI', Arial, sans-serif">
+    <text x="56" y="70" fill="#8a8985" font-size="18" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">dejavuuiux / README.md</text>
+    <text x="1144" y="70" fill="#8a8985" font-size="18" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" text-anchor="end">design + code</text>
+    <line x1="56" y1="96" x2="1144" y2="96" stroke="#2a2a29"/>
+    <text x="50" y="300" fill="#f2f1ee" font-size="132" font-weight="500" letter-spacing="-5">dejavu</text>
+    <text x="1144" y="270" fill="#f2f1ee" font-size="19" text-anchor="end">Designer who builds</text>
+    <text x="1144" y="298" fill="#8a8985" font-size="19" text-anchor="end">what they design.</text>
+    <line x1="56" y1="332" x2="1144" y2="332" stroke="#2a2a29"/>
+  </g>
+</svg>
